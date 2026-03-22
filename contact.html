@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html>
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Amalfi Restaurant | Authentic Italian Cuisine in Hythe</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+body{font-family:Inter,sans-serif;background:#faf7f2}
+h1,h2,h3{font-family:"Playfair Display",serif}
+.hero{background-image:url('https://images.unsplash.com/photo-1540189549336-e6e99c3679fe');background-size:cover;background-position:center}
+.card{transition:all .3s}
+.card:hover{transform:translateY(-6px);box-shadow:0 15px 30px rgba(0,0,0,.15)}
+</style>
+<script>
+function toggleMenu(){
+  const m=document.getElementById("mobileMenu");
+  m.classList.toggle("hidden");
+}
+</script>
+</head>
+
+<body>
+
+<nav class="bg-white/95 backdrop-blur shadow sticky top-0 z-50">
+<div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+<h1 class="text-xl md:text-2xl font-bold text-red-900">Amalfi Restaurant</h1>
+
+<button class="md:hidden text-2xl" onclick="toggleMenu()">☰</button>
+
+<div class="hidden md:flex space-x-6">
+<a href="index.html">Home</a>
+<a href="menu.html">Menu</a>
+<a href="about.html">About</a>
+<a href="testimonials.html">Testimonials</a>
+<a href="contact.html">Contact</a>
+</div>
+</div>
+
+<div id="mobileMenu" class="hidden md:hidden px-6 pb-4 space-y-3">
+<a class="block" href="index.html">Home</a>
+<a class="block" href="menu.html">Menu</a>
+<a class="block" href="about.html">About</a>
+<a class="block" href="testimonials.html">Testimonials</a>
+<a class="block" href="contact.html">Contact</a>
+</div>
+</nav>
+
+
+<section class="max-w-6xl mx-auto px-6 py-16 grid md:grid-cols-2 gap-10">
+<div>
+<h2 class="text-3xl md:text-4xl mb-6">Contact</h2>
+<p class="mb-4">Call or email to reserve a table.</p>
+<p class="mb-2"><strong>Phone:</strong> 02380 844463</p>
+<p class="mb-2"><strong>Address:</strong> 6B High Street, Hythe SO45 6AH</p>
+</div>
+
+<div class="rounded-xl overflow-hidden shadow h-[350px] md:h-[450px]">
+<iframe src="https://maps.google.com/maps?q=Hythe%20Southampton&t=&z=15&ie=UTF8&iwloc=&output=embed" class="w-full h-full"></iframe>
+</div>
+</section>
+
+
+<footer class="bg-red-900 text-white mt-20">
+<div class="max-w-6xl mx-auto px-6 py-12 grid md:grid-cols-3 gap-8 text-sm md:text-base">
+<div>
+<h3 class="text-lg mb-3">Amalfi Restaurant</h3>
+<p>Authentic Italian cuisine in Hythe inspired by the Amalfi Coast.</p>
+</div>
+
+<div>
+<h3 class="text-lg mb-3">Opening Hours</h3>
+<p>Mon–Thu 12:00–22:00<br>Fri–Sat 12:00–23:00<br>Sun 12:00–21:00</p>
+</div>
+
+<div>
+<h3 class="text-lg mb-3">Contact</h3>
+<p>02380 844463<br>6B High Street<br>Hythe SO45 6AH</p>
+</div>
+</div>
+<div class="text-center border-t border-red-700 py-4 text-sm">© 2026 Amalfi Restaurant</div>
+</footer>
+
+</body>
+</html>
